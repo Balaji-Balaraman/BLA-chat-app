@@ -1,0 +1,22 @@
+.bid-table-card table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.bid-table-card th, .bid-table-card td {
+  border: 1px solid #ddd;
+  padding: 8px;
+  text-align: center;
+}
+
+.bid-table-card input {
+  width: 60px;
+  padding: 4px;
+}
+
+.bid-table-card .actions {
+  margin-top: 1rem;
+  display: flex;
+  justify-content: flex-end;
+  gap: 8px;
+}

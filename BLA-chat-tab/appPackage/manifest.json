@@ -1,0 +1,50 @@
+{
+  "$schema": "https://developer.microsoft.com/en-us/json-schemas/teams/v1.21/MicrosoftTeams.schema.json",
+  "manifestVersion": "1.21",
+  "version": "1.0.7",
+  "id": "${{TEAMS_APP_ID}}",
+  "developer": {
+    "name": "My App, Inc.",
+    "websiteUrl": "${{TAB_ENDPOINT}}",
+    "privacyUrl": "${{TAB_ENDPOINT}}/index.html#/privacy",
+    "termsOfUseUrl": "${{TAB_ENDPOINT}}/index.html#/termsofuse"
+  },
+  "icons": {
+    "color": "color.png",
+    "outline": "outline.png"
+  },
+  "name": {
+    "short": "${{APP_NAME_SUFFIX}}",
+    "full": "Full name for BLA-chat-tab"
+  },
+  "description": {
+    "short": "Short description of BLA-chat-tab",
+    "full": "Full description of BLA-chat-tab"
+  },
+  "accentColor": "#FFFFFF",
+  "bots": [],
+  "composeExtensions": [],
+  "configurableTabs": [
+    {
+      "configurationUrl": "https://<your-app>/config",
+      "canUpdateConfiguration": true,
+      "scopes": ["team"],
+      "context": ["channelTab"]
+    }
+  ],
+  "staticTabs": [
+    {
+      "entityId": "index",
+      "name": "Home",
+      "contentUrl": "https://kind-cliff-0b33c7110.2.azurestaticapps.net/index.html#/tab",
+      "websiteUrl": "https://kind-cliff-0b33c7110.2.azurestaticapps.net/index.html#/tab",
+      "scopes": ["personal", "groupChat", "team"]
+    }
+  ],
+  "permissions": ["identity", "messageTeamMembers"],
+  "validDomains": ["https://kind-cliff-0b33c7110.2.azurestaticapps.net"],
+  "webApplicationInfo": {
+    "id": "${{AAD_APP_CLIENT_ID}}",
+    "resource": "api://${{TAB_DOMAIN}}/${{AAD_APP_CLIENT_ID}}"
+  }
+}

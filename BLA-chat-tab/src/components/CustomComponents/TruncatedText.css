@@ -1,0 +1,116 @@
+.truncated-text-container {
+  position: relative;
+  width: 100%;
+}
+
+.truncated-text {
+  word-wrap: break-word;
+  word-break: break-word;
+  hyphens: auto;
+  transition: all 0.2s ease;
+}
+
+.truncated-text.truncated {
+  cursor: help;
+}
+
+.truncated-text.truncated:hover {
+  background-color: rgba(0, 0, 0, 0.02);
+}
+
+/* Tooltip Styles */
+.truncated-text-tooltip {
+  position: absolute;
+  z-index: 1000;
+  background: #323130;
+  color: white;
+  padding: 8px 12px;
+  border-radius: 6px;
+  font-size: 14px;
+  line-height: 1.4;
+  max-width: 300px;
+  word-wrap: break-word;
+  word-break: break-word;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+  animation: tooltipFadeIn 0.2s ease-in-out;
+  pointer-events: none;
+}
+
+.tooltip-content {
+  white-space: pre-wrap;
+  word-wrap: break-word;
+  word-break: break-word;
+}
+
+.tooltip-arrow {
+  position: absolute;
+  width: 0;
+  height: 0;
+  border: 6px solid transparent;
+  border-top-color: #323130;
+  top: 100%;
+  left: 50%;
+  transform: translateX(-50%);
+}
+
+/* Tooltip positioning - adjust based on available space */
+.truncated-text-tooltip {
+  bottom: calc(100% + 8px);
+  left: 50%;
+  transform: translateX(-50%);
+}
+
+/* Dark theme support */
+@media (prefers-color-scheme: dark) {
+  .truncated-text-tooltip {
+    background: #ffffff;
+    color: #323130;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+  }
+
+  .tooltip-arrow {
+    border-top-color: #ffffff;
+  }
+}
+
+/* Animation */
+@keyframes tooltipFadeIn {
+  from {
+    opacity: 0;
+    transform: translateX(-50%) translateY(4px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(-50%) translateY(0);
+  }
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+  .truncated-text-tooltip {
+    max-width: 200px;
+    font-size: 12px;
+    padding: 6px 8px;
+  }
+}
+
+@media (max-width: 480px) {
+  .truncated-text-tooltip {
+    max-width: 180px;
+    font-size: 11px;
+    padding: 4px 6px;
+  }
+}
+
+/* High contrast mode support */
+@media (prefers-contrast: high) {
+  .truncated-text-tooltip {
+    border: 2px solid #000000;
+    background: #ffffff;
+    color: #000000;
+  }
+
+  .tooltip-arrow {
+    border-top-color: #000000;
+  }
+}

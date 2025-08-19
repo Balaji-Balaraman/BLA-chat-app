@@ -1,0 +1,122 @@
+.bid-message {
+  font-size: 14px;
+  color: #1b1b1b;
+  margin-bottom: 1rem;
+}
+
+.bid-message .header {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 6px;
+  font-size: 12px;
+  color: #999;
+}
+
+.bid-message .card {
+  background: #fff;
+  border-radius: 12px;
+  padding: 1rem;
+  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.06);
+  border: 1px solid #eee;
+}
+
+.bid-message .title-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.bid-message .title-row h3 {
+  font-size: 16px;
+  font-weight: 600;
+  margin: 0;
+}
+
+.bid-message .badge {
+  background-color: #e6f4ea;
+  color: #157347;
+  padding: 4px 8px;
+  border-radius: 6px;
+  font-size: 12px;
+  font-weight: 500;
+}
+
+.bid-message .meta {
+  font-size: 13px;
+  color: #666;
+  margin: 4px 0 12px;
+}
+
+.bid-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 10px;
+  font-size: 13px;
+}
+
+.bid-table th,
+.bid-table td {
+  text-align: left;
+  padding: 8px;
+  border-bottom: 1px solid #eee;
+}
+
+.bid-table th {
+  background-color: #f9f9f9;
+  font-weight: 600;
+}
+
+.bid-table .highlighted {
+  background-color: #f1f8ff;
+}
+
+.tags {
+  margin-top: 10px;
+  font-size: 12px;
+  color: #555;
+  background: #f2f2f2;
+  padding: 4px 8px;
+  border-radius: 6px;
+  display: inline-block;
+}
+
+.actions {
+  margin-top: 14px;
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.actions button {
+  padding: 6px 12px;
+  font-size: 13px;
+  border-radius: 6px;
+  border: none;
+  cursor: pointer;
+  font-weight: 500;
+  transition: all 0.2s ease-in-out;
+}
+
+.actions .approve {
+  background: #e6f4ea;
+  color: #157347;
+}
+
+.actions .edit {
+  background: #f0f0f0;
+  color: #444;
+}
+
+.actions .reestimate {
+  background: #e7f1fa;
+  color: #0a66c2;
+}
+
+.actions .reject {
+  background: #fde7e9;
+  color: #d32f2f;
+}
+
+.actions button:hover {
+  opacity: 0.85;
+}

@@ -1,0 +1,288 @@
+.bid-table {
+  width: 100%;
+  border-collapse: separate;
+  border-spacing: 0 10px; /* 10px gap between rows */
+  font-family: "Neue Einstellung", sans-serif;
+}
+
+/* Wrapper around each row (both header and body) to apply border and spacing */
+.bid-table-row-wrapper {
+  padding: 0;
+  border: none;
+}
+
+/* Row style for header */
+.bid-table-row-header {
+  display: grid;
+  border-radius: 8px;
+  padding: 10px 12px;
+  align-items: center;
+}
+
+/* Row style for body */
+.bid-table-row {
+  display: grid;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  padding: 10px 12px;
+  background-color: white;
+  align-items: center;
+}
+
+/* Header row styling */
+.bid-table-header-row {
+  font-weight: 600;
+  text-align: center;
+  width: min-content;
+}
+
+/* Body row alternate color */
+.bid-table-row.alt {
+  background-color: #f2f9ff;
+}
+
+/* Cell style */
+.bid-table-cell {
+  text-align: center;
+  font-size: 14px;
+  color: #333;
+  word-break: break-word;
+}
+
+/* Target Audience specific styling */
+.bid-table-cell .target-audience-text {
+  text-align: left;
+  line-height: 1.4;
+  max-height: 2.8em; /* 2 lines * 1.4em line-height */
+  overflow: hidden;
+}
+
+.bid-table-cell .target-audience-text.truncated {
+  position: relative;
+}
+
+.bid-table-cell .target-audience-text.truncated::after {
+  content: "...";
+  position: absolute;
+  bottom: 0;
+  right: 0;
+  background: inherit;
+  padding-left: 4px;
+}
+
+/* Disabled row */
+.bid-table-row.disabled {
+  background-color: #eee !important;
+  color: #aaa;
+  pointer-events: none;
+}
+
+/* Business Note Styling */
+.business-note {
+  margin-top: 1rem;
+  padding: 1rem;
+  background-color: white;
+  border-left: 3px solid #f57f7f;
+  font-size: 14px;
+  line-height: 1.6;
+  color: #929292;
+  border-radius: 6px;
+}
+
+.business-note-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  cursor: pointer;
+  user-select: none;
+  transition: background-color 0.2s ease;
+}
+
+.business-note-header:hover {
+  /* background-color: rgba(245, 127, 127, 0.05); */
+  border-radius: 4px;
+  padding: 4px;
+  margin: -4px;
+}
+
+.business-note-header h4 {
+  margin: 0;
+  font-size: 16px;
+  font-weight: 600;
+  color: black;
+}
+
+.accordion-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 24px;
+  height: 24px;
+  color: #929292;
+  transition: transform 0.3s ease;
+  border-radius: 4px;
+}
+
+.accordion-icon:hover {
+  /* background-color: rgba(146, 146, 146, 0.1); */
+}
+
+.accordion-icon.open {
+  transform: rotate(90deg);
+}
+
+.business-note-content {
+  max-height: 0;
+  overflow: hidden;
+  transition: max-height 0.3s ease, opacity 0.3s ease, margin-top 0.3s ease;
+  opacity: 0;
+  margin-top: 0;
+}
+
+.business-note-content.open {
+  max-height: 1000px;
+  opacity: 1;
+  margin-top: 1rem;
+}
+
+.business-note ul {
+  padding-left: 1.2rem;
+  margin: 0;
+}
+
+.business-note li {
+  margin-bottom: 0.5rem;
+}
+.note-list {
+  list-style-type: none;
+  padding-left: 0;
+  margin: 0;
+}
+
+.note-row {
+  display: flex;
+  gap: 2rem;
+  margin-bottom: 0.5rem;
+  align-items: flex-start;
+}
+
+.note-item {
+  flex: 1;
+}
+
+.note-item::before {
+  content: "•";
+  color: #929292;
+  font-size: 1.1rem;
+  display: inline-block;
+  width: 0.7rem;
+  /* vertical-align: middle; */
+}
+
+.f1facbz3 {
+  border-bottom: none;
+}
+
+/* New wrapper to allow horizontal scroll */
+.bid-table-scroll-wrapper {
+  overflow-x: auto;
+  max-width: 100%;
+  scrollbar-width: inherit; /* Firefox */
+}
+
+/* Optional: for WebKit browsers */
+.bid-table-scroll-wrapper::-webkit-scrollbar {
+  height: 6px;
+}
+
+.bid-table-scroll-wrapper::-webkit-scrollbar-thumb {
+  background: #ccc;
+  border-radius: 4px;
+}
+
+/* Keep grid rows from shrinking below content */
+.bid-table-row {
+  width: min-content;
+}
+
+.align-left {
+  text-align: left;
+  justify-content: flex-start;
+}
+
+.bid-table-container .fui-TableRow {
+  border-bottom: none !important;
+}
+
+/* .bid-table-row-wrapper {
+  padding: 0 !important;
+  border: none !important;
+  display: block !important;
+} */
+
+.bid-table-container .fui-TableRow:hover {
+  background-color: transparent !important;
+}
+
+/* Add space between each editable row */
+.bid-table > .bid-table-row + .bid-table-row {
+  margin-top: 4px;
+}
+
+.bid-table-cell {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  font-size: 14px;
+  color: #333;
+  word-break: break-word;
+}
+.bid-table-cell input {
+  white-space: pre-wrap;
+  word-wrap: break-word;
+  overflow-wrap: break-word;
+  resize: vertical;
+  min-height: 38px;
+}
+
+.bid-table {
+  width: 100%;
+  min-width: 900px;
+  display: flex;
+  flex-direction: column;
+}
+
+.bid-table-scroll-wrapper {
+  overflow-x: auto;
+  max-width: 100%;
+}
+
+/* Responsive tooltip positioning for Target Audience */
+@media (max-width: 768px) {
+  .bid-table-cell .target-audience-text {
+    font-size: 13px;
+    line-height: 1.3;
+    max-height: 2.6em; /* 2 lines * 1.3em line-height */
+  }
+
+  .truncated-text-tooltip {
+    max-width: 200px;
+    font-size: 12px;
+    padding: 6px 8px;
+  }
+}
+
+@media (max-width: 480px) {
+  .bid-table-cell .target-audience-text {
+    font-size: 12px;
+    line-height: 1.2;
+    max-height: 2.4em; /* 2 lines * 1.2em line-height */
+  }
+
+  .truncated-text-tooltip {
+    max-width: 180px;
+    font-size: 11px;
+    padding: 4px 6px;
+  }
+}

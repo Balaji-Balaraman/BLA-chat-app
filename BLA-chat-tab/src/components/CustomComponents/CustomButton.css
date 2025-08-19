@@ -1,0 +1,60 @@
+.custom-button {
+  padding: 6px 16px;
+  border: 1px solid transparent;
+  border-radius: 6px;
+  font-size: 14px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: background-color 0.2s ease, color 0.2s ease;
+  font-family: "Neue Einstellung";
+}
+
+/* Approve */
+.custom-button.approve {
+  background-color: #ddffee;
+  color: #26b66e;
+  border-color: #26b66e;
+}
+
+/* Re-estimate */
+.custom-button.reestimate {
+  background-color: #ddf2ff;
+  color: #086cb3;
+  border-color: #086cb3;
+}
+
+/* Reject */
+.custom-button.reject {
+  background-color: #ffdddd;
+  color: #ff3030;
+  border-color: #ff3030;
+}
+
+/* Skip */
+.custom-button.skip {
+  background-color: #fff8dd;
+  color: #d4a600;
+  border-color: #d4a600;
+}
+
+/* Edit */
+.custom-button.edit {
+  background-color: white;
+  color: #8f8f8f;
+  border-color: #8f8f8f;
+}
+
+.custom-button:disabled {
+  background-color: #f5f5f5 !important;
+  color: #b0b0b0 !important;
+  border-color: #d0d0d0 !important;
+  cursor: default;
+  opacity: 1;
+}
+
+/* Cancel */
+.custom-button.cancel {
+  background-color: #eeeeee;
+  color: #444444;
+  border-color: #bbbbbb;
+}
